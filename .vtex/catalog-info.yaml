@@ -19,6 +19,6 @@ metadata:
 spec:
   lifecycle: stable
   owner: te-0029
-  type: cli-plugin
+  type: cli
   dependsOn: []
   subcomponentOf: toolbelt
